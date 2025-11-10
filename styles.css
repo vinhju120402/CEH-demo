@@ -1,0 +1,11 @@
+.logo-container {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+}
+
+.logo {
+    width: 100px; /* Điều chỉnh kích thước logo theo ý muốn */
+    height: auto;
+}
